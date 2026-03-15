@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:blaze_powder",
+    "minecraft:bone",
+    "minecraft:bone_block",
+    "minecraft:bone_meal",
+    "minecraft:blaze_rod",
+    "minecraft:rotten_flesh"
+  ]
+}

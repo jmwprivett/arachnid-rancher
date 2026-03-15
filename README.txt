@@ -1,0 +1,1 @@
+updated it to 1.20.1, also integrated mod with Nyf's to use awesome cool spider ai from it, all credit for original mod goes to goes to TillaSiren, original mod here: https://www.curseforge.com/minecraft/mc-mods/domestic-spiders

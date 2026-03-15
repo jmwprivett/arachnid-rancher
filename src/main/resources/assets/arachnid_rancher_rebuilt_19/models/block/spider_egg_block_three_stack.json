@@ -1,0 +1,9 @@
+{
+  "parent": "arachnid_rancher_rebuilt_19:custom/spidereggthreestack",
+  "textures": {
+    "all": "arachnid_rancher_rebuilt_19:blocks/spideregg3stack",
+    "particle": "arachnid_rancher_rebuilt_19:blocks/spideregg3stack",
+    "0": "arachnid_rancher_rebuilt_19:blocks/spideregg3stack"
+  },
+  "render_type": "solid"
+}
